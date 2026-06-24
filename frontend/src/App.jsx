@@ -8,7 +8,7 @@ function App() {
         <div className="hero-content">
           <h3>Hello, I'm</h3>
           <h1>Sharmitha !</h1>
-          <h2>Frontend Developer | CSE Student</h2>
+          <h2>Frontend Developer | EIE Student</h2>
 
           <p>
             Passionate about React, Java, Web Development and building
