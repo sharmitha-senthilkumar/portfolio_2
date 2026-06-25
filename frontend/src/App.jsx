@@ -1,4 +1,3 @@
-```jsx
 import "./App.css";
 
 function App() {
@@ -9,10 +8,10 @@ function App() {
         <div className="hero-content">
           <h3>Hello, I'm</h3>
           <h1>Sharmitha</h1>
-          <h2>EIE Student | Frontend Developer</h2>
+          <h2>Frontend Developer | EIE Student</h2>
 
           <p>
-            Passionate about React, JavaScript, Java, Node.js, Express.js,
+            Passionate about React, Java, JavaScript, Node.js, Express.js,
             MongoDB, and building user-friendly web applications.
           </p>
 
@@ -28,25 +27,20 @@ function App() {
         </div>
       </section>
 
-      {/* About Section */}
+      {/* About */}
       <section className="section" id="about">
         <h2>About Me</h2>
 
         <p>
           I am Sharmitha, a Third-Year Electronics and Instrumentation
           Engineering (EIE) student at Kongu Engineering College.
-          I am passionate about web development and continuously learning
-          modern technologies like React.js, Node.js, Express.js,
-          MongoDB, Java, and JavaScript.
-        </p>
-
-        <p>
-          My goal is to build efficient, user-friendly applications and
-          pursue a career in the software industry.
+          I am passionate about Frontend Development and Full Stack Web
+          Development. I enjoy creating responsive and user-friendly
+          applications using modern technologies.
         </p>
       </section>
 
-      {/* Skills Section */}
+      {/* Skills */}
       <section className="section">
         <h2>Skills</h2>
 
@@ -54,17 +48,17 @@ function App() {
           <div className="skill-card">HTML</div>
           <div className="skill-card">CSS</div>
           <div className="skill-card">JavaScript</div>
-          <div className="skill-card">React.js</div>
+          <div className="skill-card">React</div>
           <div className="skill-card">Node.js</div>
           <div className="skill-card">Express.js</div>
-          <div className="skill-card">MongoDB</div>
+          <div className="skill-card">MongoDB Atlas</div>
           <div className="skill-card">Java</div>
           <div className="skill-card">Python</div>
           <div className="skill-card">Git & GitHub</div>
         </div>
       </section>
 
-      {/* Projects Section */}
+      {/* Projects */}
       <section className="section">
         <h2>Projects</h2>
 
@@ -72,15 +66,15 @@ function App() {
           <h3>Attendance Management System</h3>
 
           <p>
-            A full-stack Attendance Management System developed using
-            React.js, Node.js, Express.js, MongoDB Atlas, HTML, CSS,
-            and JavaScript.
+            A full-stack Attendance Management System built using React,
+            Node.js, Express.js, MongoDB Atlas, HTML, CSS, and JavaScript.
           </p>
 
           <p>
-            The system allows teachers to manage daily student attendance,
-            store attendance records securely in MongoDB Atlas, and view
-            attendance status efficiently.
+            This application stores and manages daily student attendance
+            records in MongoDB Atlas. Users can mark attendance, update
+            records, and track student attendance efficiently through a
+            simple and responsive interface.
           </p>
 
           <a
@@ -97,8 +91,8 @@ function App() {
           <h3>Portfolio Website</h3>
 
           <p>
-            Personal portfolio website built using React and Vite to
-            showcase skills, projects, and achievements.
+            Personal portfolio website developed using React and Vite to
+            showcase my skills, projects, and achievements.
           </p>
         </div>
 
@@ -106,13 +100,13 @@ function App() {
           <h3>EV BMS Charge Monitor</h3>
 
           <p>
-            Battery Management System for monitoring battery health,
-            charge levels, and fire protection in electric vehicles.
+            Battery Management System for monitoring battery status,
+            charging conditions, and fire protection in electric vehicles.
           </p>
         </div>
       </section>
 
-      {/* Contact Section */}
+      {/* Contact */}
       <section className="section" id="contact">
         <h2>Contact Me</h2>
 
@@ -129,4 +123,4 @@ function App() {
 }
 
 export default App;
-```
+
